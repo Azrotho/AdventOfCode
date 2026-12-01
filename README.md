@@ -16,3 +16,11 @@ l'objectif de 2025 était de faire les casse-tête avec un langage différent pa
 | [Jour 6](https://github.com/Azrotho/AdventOfCode/2025/tree/main/day6)           | Odin          |    [Sujet](https://adventofcode.com/2025/day/6)       |             |
 
 
+# 2026
+
+aucune idée cette année
+
+
+| Jour | Langage | Sujet | Status |
+| --------- | -------- | --- | ----------- |
+| [Jour 1](https://github.com/Azrotho/AdventOfCode/2026/tree/main/day1)           | Java        |    [Sujet](https://adventofcode.com/2026/day/1)       | 🌟            |
