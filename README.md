@@ -18,9 +18,10 @@ l'objectif de 2025 était de faire les casse-tête avec un langage différent pa
 
 # 2026
 
-aucune idée cette année
+aucune idée cette année, probablement java only histoire de finir
 
 
 | Jour | Langage | Sujet | Status |
 | --------- | -------- | --- | ----------- |
 | [Jour 1](https://github.com/Azrotho/AdventOfCode/2026/tree/main/day1)           | Java        |    [Sujet](https://adventofcode.com/2026/day/1)       | 🌟            |
+| [Jour 2](https://github.com/Azrotho/AdventOfCode/2026/tree/main/day2)           | Java          |    [Sujet](https://adventofcode.com/2026/day/2)       | 🌟            |
