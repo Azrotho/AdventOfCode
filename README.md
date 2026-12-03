@@ -25,3 +25,4 @@ aucune idée cette année, probablement java only histoire de finir
 | --------- | -------- | --- | ----------- |
 | [Jour 1](https://github.com/Azrotho/AdventOfCode/2026/tree/main/day1)           | Java        |    [Sujet](https://adventofcode.com/2026/day/1)       | 🌟            |
 | [Jour 2](https://github.com/Azrotho/AdventOfCode/2026/tree/main/day2)           | Java          |    [Sujet](https://adventofcode.com/2026/day/2)       | 🌟            |
+| [Jour 3](https://github.com/azrotho) | Java |    [Sujet](https://adventofcode.com/2026/day3)       | 🌟            |
